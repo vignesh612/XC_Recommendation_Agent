@@ -1,0 +1,13 @@
+dft_search_agent/
+├── app.py                 # Main Streamlit application
+├── database/
+│   ├── init_db.py        # Database setup
+│   └── dft_database.db   # SQLite database (created automatically)
+├── agent/
+│   ├── sql_agent.py      # Core LLM + SQL logic
+│   ├── query_fixer.py    # SQL validation and fixing
+│   └── prompts.py        # Prompt templates
+├── utils/
+│   └── helpers.py        # Utility functions
+├── requirements.txt      # Dependencies
+└── dft_data.txt         # Your original data file
